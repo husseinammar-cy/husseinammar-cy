@@ -20,15 +20,6 @@
 
 ---
 
-## ⭐ المشروع الأساسي
-
-### 🔑 [MIFTAH — صلاحيات مؤقتة موقّعة رقمياً على Linux](https://github.com/husseinammr/MIFTAH)
-مشروع التخرج. بدل ما الموظف ياخذ sudo للأبد، ياخذ **أمر واحد، على جهاز واحد، لمدة محددة**، بعد موافقة.
-السيرفر يوقّع التفويض بـ **Ed25519**، وجهاز Linux يتأكد منه بنفسه، يكتب قاعدة sudoers مؤقتة، ويحذفها وحده من يخلص الوكت.
-`FastAPI` · `PostgreSQL` · `React` · `systemd` · `Ed25519`
-
----
-
 ## 🛡️ الشبكات وكشف التهديدات
 
 | المشروع | شنو يسوي |
@@ -43,6 +34,7 @@
 
 | المشروع | شنو يسوي |
 |---|---|
+| [MIFTAH](https://github.com/husseinammr/MIFTAH) | صلاحيات sudo مؤقتة موقّعة بـ Ed25519 على Linux: أمر واحد، لمدة محددة، وتنحذف وحدها |
 | [SEMAC](https://github.com/husseinammr/semac) | وصول طبي طارئ آمن: RBAC + Break-Glass + سجل تدقيق بسلسلة هاش |
 | [CryptoLab](https://github.com/husseinammr/crypto-lab) | تشفير وفك تشفير وهاش بخوارزميات حقيقية داخل المتصفح · [🌐 تجربة](https://husseinammr.github.io/crypto-lab/) |
 | [StegoForge](https://github.com/husseinammr/stegoforge) | إخفاء البيانات بالصور (LSB) وتحليل جنائي رقمي · [🌐 تجربة](https://husseinammr.github.io/stegoforge/) |
