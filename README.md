@@ -24,35 +24,35 @@
 
 | المشروع | شنو يسوي |
 |---|---|
-| [NetLab Sentinel](https://github.com/husseinammr/NetLab-Sentinel) | مختبر يحاكي الهجمات ويراقبها ويكتشفها، مع تحليل بالذكاء الاصطناعي |
-| [SentryNet AI](https://github.com/husseinammr/sentrynet-ai) | تحليل حركة الشبكة بـ Isolation Forest واستجابة تلقائية للتهديدات · [🌐 تجربة](https://husseinammr.github.io/sentrynet-ai/) |
-| [AI Network Intrusion Detection](https://github.com/husseinammr/AI-Based-Network-Intrusion-Detection) | كشف هجمات مسح المنافذ بـ Random Forest، مقارنة التحليل الثابت والديناميكي |
-| [NetWatch](https://github.com/husseinammr/NetWatch) | منصة فحص شبكات بـ Nmap مع تنبيهات لحظية ولوحة تحكم |
-| [Snort + ELK SOC Lab](https://github.com/husseinammr/Snort-ELK-project) | مختبر SOC: Snort يكشف، و ELK يجمع ويعرض التنبيهات |
+| [NetLab Sentinel](https://github.com/husseinammar-cy/NetLab-Sentinel) | مختبر يحاكي الهجمات ويراقبها ويكتشفها، مع تحليل بالذكاء الاصطناعي |
+| [SentryNet AI](https://github.com/husseinammar-cy/sentrynet-ai) | تحليل حركة الشبكة بـ Isolation Forest واستجابة تلقائية للتهديدات · [🌐 تجربة](https://husseinammar-cy.github.io/sentrynet-ai/) |
+| [AI Network Intrusion Detection](https://github.com/husseinammar-cy/AI-Based-Network-Intrusion-Detection) | كشف هجمات مسح المنافذ بـ Random Forest، مقارنة التحليل الثابت والديناميكي |
+| [NetWatch](https://github.com/husseinammar-cy/NetWatch) | منصة فحص شبكات بـ Nmap مع تنبيهات لحظية ولوحة تحكم |
+| [Snort + ELK SOC Lab](https://github.com/husseinammar-cy/Snort-ELK-project) | مختبر SOC: Snort يكشف، و ELK يجمع ويعرض التنبيهات |
 
 ## 🔐 الوصول والتشفير والتحقيق
 
 | المشروع | شنو يسوي |
 |---|---|
-| [MIFTAH](https://github.com/husseinammr/MIFTAH) | صلاحيات sudo مؤقتة موقّعة بـ Ed25519 على Linux: أمر واحد، لمدة محددة، وتنحذف وحدها |
-| [SEMAC](https://github.com/husseinammr/semac) | وصول طبي طارئ آمن: RBAC + Break-Glass + سجل تدقيق بسلسلة هاش |
-| [CryptoLab](https://github.com/husseinammr/crypto-lab) | تشفير وفك تشفير وهاش بخوارزميات حقيقية داخل المتصفح · [🌐 تجربة](https://husseinammr.github.io/crypto-lab/) |
-| [StegoForge](https://github.com/husseinammr/stegoforge) | إخفاء البيانات بالصور (LSB) وتحليل جنائي رقمي · [🌐 تجربة](https://husseinammr.github.io/stegoforge/) |
-| [OSINT Platform](https://github.com/husseinammr/OSINT-Platform) | جمع معلومات مفتوحة المصدر عن الدومينات والـ IP والإيميلات · [🌐 تجربة](https://husseinammr.github.io/OSINT-Platform/) |
+| [MIFTAH](https://github.com/husseinammar-cy/MIFTAH) | صلاحيات sudo مؤقتة موقّعة بـ Ed25519 على Linux: أمر واحد، لمدة محددة، وتنحذف وحدها |
+| [SEMAC](https://github.com/husseinammar-cy/semac) | وصول طبي طارئ آمن: RBAC + Break-Glass + سجل تدقيق بسلسلة هاش |
+| [CryptoLab](https://github.com/husseinammar-cy/crypto-lab) | تشفير وفك تشفير وهاش بخوارزميات حقيقية داخل المتصفح · [🌐 تجربة](https://husseinammar-cy.github.io/crypto-lab/) |
+| [StegoForge](https://github.com/husseinammar-cy/stegoforge) | إخفاء البيانات بالصور (LSB) وتحليل جنائي رقمي · [🌐 تجربة](https://husseinammar-cy.github.io/stegoforge/) |
+| [OSINT Platform](https://github.com/husseinammar-cy/OSINT-Platform) | جمع معلومات مفتوحة المصدر عن الدومينات والـ IP والإيميلات · [🌐 تجربة](https://husseinammar-cy.github.io/OSINT-Platform/) |
 
 ## 📚 التعليم والتوعية
 
 | المشروع | شنو يسوي |
 |---|---|
-| [Linux Security Lab](https://github.com/husseinammr/linux-security-lab) | منصة تفاعلية لتعلّم أمن Linux بطرفية افتراضية داخل المتصفح |
-| [Linux Permission Lab](https://github.com/husseinammr/linux-permission-lab) | مختبر تفاعلي لصلاحيات Linux: ACL و SUID وسيناريوهات بطرفية محاكاة · [🌐 تجربة](https://husseinammr.github.io/linux-permission-lab/) |
-| [PhishShield](https://github.com/husseinammr/phishshield) | منصة توعية ضد التصيد الإلكتروني للمؤسسات |
-| [CyberCert Hub](https://github.com/husseinammr/Cyber-Cert) | دليل لـ 41 شهادة أمن سيبراني ومسارات مهنية وخرائط طريق |
+| [Linux Security Lab](https://github.com/husseinammar-cy/linux-security-lab) | منصة تفاعلية لتعلّم أمن Linux بطرفية افتراضية داخل المتصفح |
+| [Linux Permission Lab](https://github.com/husseinammar-cy/linux-permission-lab) | مختبر تفاعلي لصلاحيات Linux: ACL و SUID وسيناريوهات بطرفية محاكاة · [🌐 تجربة](https://husseinammar-cy.github.io/linux-permission-lab/) |
+| [PhishShield](https://github.com/husseinammar-cy/phishshield) | منصة توعية ضد التصيد الإلكتروني للمؤسسات |
+| [CyberCert Hub](https://github.com/husseinammar-cy/Cyber-Cert) | دليل لـ 41 شهادة أمن سيبراني ومسارات مهنية وخرائط طريق |
 
 ---
 
 <div align="center">
 
-📫 تواصل وياي: [GitHub](https://github.com/husseinammr)
+📫 تواصل وياي: [GitHub](https://github.com/husseinammar-cy)
 
 </div>
