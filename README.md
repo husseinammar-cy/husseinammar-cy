@@ -53,6 +53,7 @@
 | المشروع | شنو يسوي |
 |---|---|
 | [Linux Security Lab](https://github.com/husseinammr/linux-security-lab) | منصة تفاعلية لتعلّم أمن Linux بطرفية افتراضية داخل المتصفح |
+| [Linux Permission Lab](https://github.com/husseinammr/linux-permission-lab) | مختبر تفاعلي لصلاحيات Linux: ACL و SUID وسيناريوهات بطرفية محاكاة · [🌐 تجربة](https://husseinammr.github.io/linux-permission-lab/) |
 | [PhishShield](https://github.com/husseinammr/phishshield) | منصة توعية ضد التصيد الإلكتروني للمؤسسات |
 | [CyberCert Hub](https://github.com/husseinammr/Cyber-Cert) | دليل لـ 41 شهادة أمن سيبراني ومسارات مهنية وخرائط طريق |
 
