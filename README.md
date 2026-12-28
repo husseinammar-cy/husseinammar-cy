@@ -82,6 +82,6 @@
 
 <div align="center">
 
-📫 تواصل وياي: [GitHub](https://github.com/husseinammar-cy)
+✈️ تواصل وياي على تليجرام: [@e_7x2](https://t.me/e_7x2)
 
 </div>
