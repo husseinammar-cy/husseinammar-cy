@@ -29,6 +29,7 @@
 | [AI Network Intrusion Detection](https://github.com/husseinammar-cy/AI-Based-Network-Intrusion-Detection) | كشف هجمات مسح المنافذ بـ Random Forest، مقارنة التحليل الثابت والديناميكي |
 | [NetWatch](https://github.com/husseinammar-cy/NetWatch) | منصة فحص شبكات بـ Nmap مع تنبيهات لحظية ولوحة تحكم |
 | [Snort + ELK SOC Lab](https://github.com/husseinammar-cy/Snort-ELK-project) | مختبر SOC: Snort يكشف، و ELK يجمع ويعرض التنبيهات |
+| [TwinShield](https://github.com/husseinammar-cy/twinshield) | دفاع ذاتي بالتوأم الرقمي: شبكة مؤسسة محاكاة تختبر عليها الهجمات وآليات الدفاع |
 
 ## 🔐 الوصول والتشفير والتحقيق
 
@@ -48,6 +49,12 @@
 | [Linux Permission Lab](https://github.com/husseinammar-cy/linux-permission-lab) | مختبر تفاعلي لصلاحيات Linux: ACL و SUID وسيناريوهات بطرفية محاكاة · [🌐 تجربة](https://husseinammar-cy.github.io/linux-permission-lab/) |
 | [PhishShield](https://github.com/husseinammar-cy/phishshield) | منصة توعية ضد التصيد الإلكتروني للمؤسسات |
 | [CyberCert Hub](https://github.com/husseinammar-cy/Cyber-Cert) | دليل لـ 41 شهادة أمن سيبراني ومسارات مهنية وخرائط طريق |
+
+## 📱 تطبيقات
+
+| المشروع | شنو يسوي |
+|---|---|
+| [ذكّرني (Thakirni)](https://github.com/husseinammar-cy/thakirni) | تطبيق PWA لطلاب الجامعة: الجدول والمشاريع والامتحانات والمهام بمكان واحد |
 
 ---
 
