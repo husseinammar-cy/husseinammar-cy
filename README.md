@@ -1,10 +1,8 @@
 <div align="center">
 
-# 👋 هلا، آني حسين عمار
-### Hussein Ammar · Cybersecurity Student
+<img src="https://raw.githubusercontent.com/husseinammar-cy/husseinammar-cy/main/assets/banner.svg" alt="Hussein Ammar — Cybersecurity Student" width="100%">
 
-طالب أمن سيبراني بالجامعة المستنصرية — قسم علوم الحاسوب 🇮🇶
-أحب أبني أدوات أمنية **تشتغل فعلاً**، مو بس واجهات حلوة: من صلاحيات Linux، لكشف التسلل بالذكاء الاصطناعي، لمختبرات SOC.
+**طالب أمن سيبراني بالجامعة المستنصرية 🇮🇶 — أبني أدوات أمنية تشتغل فعلاً، مو بس واجهات حلوة.**
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Kali](https://img.shields.io/badge/Kali-557C94?style=flat-square&logo=kalilinux&logoColor=white)
@@ -19,6 +17,25 @@
 </div>
 
 ---
+
+## 🎯 اهتماماتي
+
+| | |
+|---|---|
+| 🐧 **أمن Linux** | صلاحيات، ACL، SUID، وصول مؤقت موقّع |
+| 🔎 **كشف التسلل** | تعلّم آلة، Snort، مختبرات SOC و ELK |
+| 🔐 **التحكم بالوصول** | RBAC، Break-Glass، سجلات تدقيق غير قابلة للتعديل |
+| 🎓 **التوعية والتعليم** | مختبرات تفاعلية بالعربي داخل المتصفح |
+
+## ⭐ مشاريع مميزة
+
+<table>
+<tr><td><a href="https://github.com/husseinammar-cy/NetLab-Sentinel"><img src="https://raw.githubusercontent.com/husseinammar-cy/husseinammar-cy/main/assets/cards/netlab-sentinel.svg" alt="NetLab-Sentinel" width="420"></a></td><td><a href="https://github.com/husseinammar-cy/sentrynet-ai"><img src="https://raw.githubusercontent.com/husseinammar-cy/husseinammar-cy/main/assets/cards/sentrynet-ai.svg" alt="sentrynet-ai" width="420"></a></td></tr>
+<tr><td><a href="https://github.com/husseinammar-cy/MIFTAH"><img src="https://raw.githubusercontent.com/husseinammar-cy/husseinammar-cy/main/assets/cards/miftah.svg" alt="MIFTAH" width="420"></a></td><td><a href="https://github.com/husseinammar-cy/semac"><img src="https://raw.githubusercontent.com/husseinammar-cy/husseinammar-cy/main/assets/cards/semac.svg" alt="semac" width="420"></a></td></tr>
+<tr><td><a href="https://github.com/husseinammar-cy/twinshield"><img src="https://raw.githubusercontent.com/husseinammar-cy/husseinammar-cy/main/assets/cards/twinshield.svg" alt="twinshield" width="420"></a></td><td><a href="https://github.com/husseinammar-cy/linux-security-lab"><img src="https://raw.githubusercontent.com/husseinammar-cy/husseinammar-cy/main/assets/cards/linux-security-lab.svg" alt="linux-security-lab" width="420"></a></td></tr>
+</table>
+
+## 🗂️ كل المشاريع
 
 ## 🛡️ الشبكات وكشف التهديدات
 

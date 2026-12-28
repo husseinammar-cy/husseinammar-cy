@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 170" width="560" height="170" role="img" aria-label="SEMAC">
+<rect x="1" y="1" width="558" height="168" rx="14" fill="#0f172a" stroke="#1e293b" stroke-width="2"/>
+<rect x="1" y="1" width="8" height="168" rx="4" fill="#f87171"/>
+<text x="32" y="56" font-family="'Segoe UI',Tahoma,Arial,sans-serif" font-size="28" font-weight="700" fill="#f1f5f9">SEMAC</text>
+<text x="32" y="94" font-family="'Segoe UI',Tahoma,Arial,sans-serif" font-size="16" fill="#94a3b8">Emergency medical access: RBAC, break-glass, hash-chained audit</text>
+<rect x="32" y="116" width="172" height="30" rx="15" fill="#f87171" fill-opacity="0.15" stroke="#f87171" stroke-opacity="0.5"/>
+<text x="46" y="136" font-family="'Segoe UI',Tahoma,Arial,sans-serif" font-size="14" fill="#f87171">Python · FastAPI</text></svg>
