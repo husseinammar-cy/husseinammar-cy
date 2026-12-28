@@ -2,7 +2,10 @@
 
 <img src="https://raw.githubusercontent.com/husseinammar-cy/husseinammar-cy/main/assets/banner.svg" alt="Hussein Ammar — Cybersecurity Student" width="100%">
 
-**طالب أمن سيبراني بالجامعة المستنصرية 🇮🇶 — أبني أدوات أمنية تشتغل فعلاً، مو بس واجهات حلوة.**
+# 🔐 أبني أدوات أمنية تشتغل فعلاً
+**21 مشروع · أمن Linux · كشف التسلل · مختبرات SOC · تطبيقات للعراق 🇮🇶**
+
+طالب أمن سيبراني بالجامعة المستنصرية، وأتعلّم بالبناء.
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Kali](https://img.shields.io/badge/Kali-557C94?style=flat-square&logo=kalilinux&logoColor=white)
@@ -73,6 +76,7 @@
 |---|---|
 | [ذكّرني (Thakirni)](https://github.com/husseinammar-cy/thakirni) | تطبيق PWA لطلاب الجامعة: الجدول والمشاريع والامتحانات والمهام بمكان واحد |
 | [وين طلبي؟ (Wein Talabi)](https://github.com/husseinammar-cy/wein-talabi) | منصة تتبّع توصيل للعراق: تتبّع حي للزبون بدون تطبيق، لوحة متجر، تطبيق مندوب، وإدارة شركة التوصيل |
+| سجل الحسابات الرسمية (Official Accounts Registry) · [🌐 تجربة](https://official-accounts-registry.vercel.app) | لوحة عربية لمراقبة أمن حسابات الوزارات والجهات العراقية الرسمية على وسائل التواصل (نموذج أولي، الكود خاص) |
 
 ---
 
